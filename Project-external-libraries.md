@@ -1,5 +1,5 @@
 # External libraries
-## Motion Capture sensors documentations
+## Motion Capture system documentations
 ### Adafruit BNO055 Sensor documentations
  * [Sensor main page](https://www.bosch-sensortec.com/bst/products/all_products/bno055)
  * [Sensor datasheet](https://cdn-shop.adafruit.com/datasheets/BST_BNO055_DS000_12.pdf)
@@ -11,3 +11,4 @@
  * [ESPAsyncTCP library](https://github.com/me-no-dev/ESPAsyncTCP)
  * [ESPAsyncWebServer library](https://github.com/me-no-dev/ESPAsyncWebServer)
  * [ESPAsyncMQTTClient](https://github.com/marvinroger/async-mqtt-client)
+## Android client external libraries
